@@ -20,7 +20,7 @@ This project focuses on remodelling the existing website to improve its usabilit
 
 **Existing website:** https://www.envirocollective.ca/
 
-## 🎯 Project Goals
+## 🎯 Project Goals!
 
 - 🎨 **Modern Design** - Create a clean, cohesive, and visually engaging interface.
 - 🧭 **Better Navigation** - Make important information and resources easier to find.
