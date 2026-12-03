@@ -1,4 +1,4 @@
-# 🏁 Final Project Delivery & Lessons Learned
+# 🏁 Final Project Delivery & Learning Outcome
 
 This folder contains our team's final project deliverables, completed WordPress solution, customer feedback, and reflections on the overall design and development journey.
 
